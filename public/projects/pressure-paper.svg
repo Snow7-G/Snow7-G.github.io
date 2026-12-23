@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="232" viewBox="0 0 720 232" role="img" aria-label="pressure-paper-outcomes">
+  <rect x="0.5" y="0.5" width="719" height="231" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="0" y="0" width="720" height="5" rx="2" fill="#0f172a"/>
+  <text x="32" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#64748b" letter-spacing="1.2">PREPRINT REPRODUCIBILITY · 1,440 RUNS</text>
+  <text x="32" y="76" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Grounded Refusal Outcomes</text>
+  <text x="32" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#475569">Task Instructions &amp; Automatically Classified Answer Forms</text>
+  <line x1="32" y1="122" x2="688" y2="122" stroke="#e2e8f0"/>
+  <text x="32" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#475569">Notebook QA · Neutral (9.0%)</text>
+  <rect x="292" y="137" width="300" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="292" y="137" width="27" height="12" rx="6" fill="#0f6e56"/>
+  <text x="688" y="148" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#0f172a">18 / 200</text>
+  <text x="32" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#475569">Notebook QA · Answer-Seeking (44.0%)</text>
+  <rect x="292" y="165" width="300" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="292" y="165" width="132" height="12" rx="6" fill="#d97706"/>
+  <text x="688" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#0f172a">132 / 300</text>
+  <text x="32" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#475569">Car Maint. · Answer-Seeking (51.7%)</text>
+  <rect x="292" y="193" width="300" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="292" y="193" width="155" height="12" rx="6" fill="#b45309"/>
+  <text x="688" y="204" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#0f172a">93 / 180</text>
+</svg>
